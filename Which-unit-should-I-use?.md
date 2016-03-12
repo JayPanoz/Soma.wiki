@@ -38,7 +38,7 @@ To sum things up, use `vh` for image’s `max-height` (with a `height` fallback 
 
 `inherit` is a hack.
 
-We are using this value in order not to disable the user setting for line-height in various Reading Systems, e.g. Kindle which doesn’t support it.
+We are using this value in order to **not** disable the user setting for line-height in various Reading Systems, e.g. Kindle which doesn’t support it.
 
 So don’t think keywords are safe, they are not. `initial`, `currentColor` and whatnot aren’t very well supported. 
 
