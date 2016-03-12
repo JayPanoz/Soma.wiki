@@ -24,6 +24,8 @@ You can even achieve some great tricks with it, like margins based on container�
 
 That’s our current champion. Though obscure at first sight, `em` is allowing vertical rhythm, well-proportioned reflow, visual harmony when eBook is presented on fake spreads (2 columns), &c.
 
+On the other hand, be insanely cautious with `em` values for margins and paddings, especially left and right; if the user increases font-size, margins will increase accordingly. As a result, you get bigger text in a smaller container. This is the reason why we are using values in `%` for that (computed based on width of container).
+
 ## rem
 
 I’m not saying you should avoid `rem` but the problem is you are likely to provide a fallback in `px`. In other words, Reading Systems that don’t support `rem` will use the value in pixels and the user won’t be able to increase font size.
