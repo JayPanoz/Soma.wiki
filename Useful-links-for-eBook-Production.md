@@ -1,6 +1,6 @@
 eBook Production is a little bit different than web development. So here are some links that could prove useful…
 
-## Useful Documentation
+## Official Documentation
 
 - [EPUB3’s CSS Property Reference](http://www.idpf.org/accessibility/guidelines/content/style/reference.php)
 - [ePub2’s OPS Style sheets](http://www.idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section3.0)
