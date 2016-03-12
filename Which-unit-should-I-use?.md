@@ -14,7 +14,7 @@ As for the other units, they are absolute and belong to print. ‘Nuff said.
 
 ## Percentage
 
-That’s a lot better. Don’t hesitate to use percentage if you fell comfortable with it.
+That’s a lot better. Don’t hesitate to use percentage if you feel comfortable with it.
 
 You can even achieve some great tricks with it, like margins based on container’s width (or screen if you prefer), responsive image grids, sup & sub positioning, etc.
 
