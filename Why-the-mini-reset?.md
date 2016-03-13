@@ -1,6 +1,6 @@
 That small part in the CSS is more of a normalize than a reset actually. I decided to call it “reset” anyway since it does reset some styles and was heavily inspired by Eric Meyer’s (web) reset—in particular the “HTML5 display-role reset for older browsers”.
 
-This mini reset has been customized for Ulysses’ output, it **by no means** cover other usages. It can serve as a foundation for sure but don’t expect it to normalize/reset anything like the one in the future eBook CSS framework was designed to do.
+This mini reset has been customized for Ulysses’ output, it **by no means** cover other usages. It can serve as a foundation for sure but don’t expect it to normalize/reset anything in any case.
 
 Let’s see what this mini reset is achieving.
 
