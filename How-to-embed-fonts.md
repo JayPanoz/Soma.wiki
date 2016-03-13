@@ -99,6 +99,12 @@ Classification can be `serif`, `sans-serif` and `monospace`. Don’t count on `c
 
 **Do not ever** declare `font-family` for `p`, `li`, &c.
 
+#### A note on font stacks
+
+Don’t expect eBook-safe fonts like you’d expect web-safe fonts a few years ago. 
+
+Actually the concept of eBook-safe fonts has not ever existed at some time. Never have we been able to use one and only “default font” for all devices and apps, not even Georgia or Arial.
+
 ### Headings
 
 For headings, you’ve got no choice: 
@@ -176,7 +182,7 @@ Please note this `meta` will:
 
 In other words, if the reader wants to use his settings for H&J—you can find them in iOS Settings (app) > iBooks (tab)—he must switch to an iBooks’ typeface (see list of default above).
 
-### A note about iBooks’ default typefaces
+### A note on iBooks’ default typefaces
 
 It seems iBooks is making use of prefixed fonts to benefit from predefined combinations (unconfirmed), font sizes and line heights. [See this gist for more details](https://gist.github.com/JayPanoz/00d8887c68f176c76c49).
 
