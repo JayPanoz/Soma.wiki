@@ -1,4 +1,4 @@
-Soma was designed as a blueprint, it does the dirty work so that you don’t have to deal with it. 
+Soma was designed as a blueprint, it does the dirty work so that you don’t have to. 
 
 Though its typesetting is perfectly usable AS-IS, you may want to inject some custom styles of yours. Hence this list of inspirations.
 
@@ -26,7 +26,7 @@ As seen in [*Designing in the borderlands*](http://www.frankchimero.com/writing/
 
 ### Notes
 
-- If you want to align illustrations vertically, it is far easier to produce a fullscreen image (aspect ratio 16:9, `text-align: center` for wrap, `height` for wrap and `img`.
+- If you want to align illustrations vertically, it is far easier to produce a fullscreen image (aspect ratio 16:9, `text-align: center` for wrap, `height` for wrap and `img`).
 - One font size fits all is a clever idea, especially as some eReader’s users are pushing the setting to 36 pt (accessibility). Make sure negative space and other styles clarify your layout.
 - Don’t rely on `text-transform: uppercase` when needed, type in upper-case.
 - Beware of text in color. Don’t forget it will be rendered as grayscale on eInk devices.
