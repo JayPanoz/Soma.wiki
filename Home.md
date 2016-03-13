@@ -36,6 +36,7 @@ ePub styling can become pretty hardcore, really fast. To sum things up, here are
 
 - [General Rules](https://github.com/JayPanoz/Soma/wiki/Editing-Soma)
 - [Which unit should I use?](https://github.com/JayPanoz/Soma/wiki/Which-unit-should-I-use%3F)
+- [How to deal with User Settings](https://github.com/JayPanoz/Soma/wiki/How-to-deal-with-User-Settings)
 
 ### Editing the ePub file
 
