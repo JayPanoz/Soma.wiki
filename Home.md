@@ -30,6 +30,7 @@ ePub styling can become pretty hardcore, really fast. To sum things up, here are
 
 - [Why the charset?](https://github.com/JayPanoz/Soma/wiki/Why-the-charset%3F)
 - [Why the namespaces?](https://github.com/JayPanoz/Soma/wiki/Why-the-namespaces%3F)
+- [Why the mini reset?](https://github.com/JayPanoz/Soma/wiki/Why-the-mini-reset%3F)
 
 ### Editing Soma
 
