@@ -42,6 +42,6 @@ To sum things up, use `vh` for image’s `max-height` (with a `height` fallback 
 
 We are using this value in order to **not** disable the user setting for line-height in various Reading Systems, e.g. Kindle which doesn’t support it.
 
-So don’t think keywords are safe, they are not. `initial`, `currentColor` and whatnot aren’t very well supported. 
+So don’t think keywords are safe, they are not. `initial`, `unset` and whatnot aren’t very well supported. `currentColor` is safe though, and we are using it for `hr` so if you want borders the color of text, go with it.
 
 As for `font-size` keywords (e.g. medium, x-large, etc.), though the provide more preciseness for Mobi7, they may disable the font size setting in some other RS.
