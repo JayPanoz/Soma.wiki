@@ -80,24 +80,23 @@ As a reminder, here is our `hr` styling:
 hr {
   width: 25%;
   margin: 1.4375em 37.5%;
-  height: 1px;
-  background-color: #171717;
+  height: 0;
   border: none;
-  border-top: 1px solid #EAEAEA;
+  border-top: 0.125em solid currentColor;
+  opacity: 0.5;
 }
 ```
 
-So yeah, we are using `height` + `background-color` in combination with a `border-top`. 
+So yeah, we are using `border-top` in combination with `opacity`. 
 
 “WTF! [Insert Jackie Chan meme here] How is that, kitty.”
 
 OK, let me explain that step by step before throwing me under the bus. 
 
 1. `margin` has to use `100% - (width/2)` for `-right` and `-left` since, well, **a footnote** in the ePub2 spec states that the value `auto` can default to `O`. And Indeed, it defaults to `0` in RMSDK so `margin: 1.4375em auto` won’t center our `hr` in an awful lot of apps/devices—yep, we all hate the guys who green lighted that and they will be remembered as “the guys making our lives miserable”.
-2. `height: 1px` and `background-color: #171717` allow us to draw a black rule.
-3. We reset the `border` because it’s so damn ugly by default. 
-4. we add a 1 pixel `border-top` with the color `#EAEAEA` to draw a gray rule. It must be `border-top` because dat RMSDK won’t take `margin-top` and `margin-bottom` into account if we use `border-bottom`.
-5. RS overrides `background-color` in night mode, which leaves us with the light gray `border-top`. Epic win, kill me now.
+2. We reset the `border` because it’s so damn ugly by default. 
+3. we add a 2 pixels `border-top` with the keyword `currentColor` to draw a black rule. It must be `border-top` because dat RMSDK won’t take `margin-top` and `margin-bottom` into account if we use `border-bottom`.
+4. We add `opacity` to make it grayscale. Epic win, kill me now.
 
 “But why going with a rule?” you may ask…
 
