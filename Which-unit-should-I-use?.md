@@ -28,9 +28,11 @@ On the other hand, be insanely cautious with `em` values for margins and padding
 
 ## rem
 
-I’m not saying you should avoid `rem` but the problem is you are likely to provide a fallback in `px`. In other words, Reading Systems that don’t support `rem` will use the value in pixels and the user won’t be able to increase font size.
+~~I’m not saying you should avoid `rem` but the problem is you are likely to provide a fallback in `px`. In other words, Reading Systems that don’t support `rem` will use the value in pixels and the user won’t be able to increase font size.~~
 
-So because you basically should use `em` as a fallback, the benefits of using `rem` are reduced to zero.
+~~So because you basically should use `em` as a fallback, the benefits of using `rem` are reduced to zero.~~
+
+So, after extended testing, “value `rem` considered harmful, even in EPUB 3”. Reading System developers have broken so many things it doesn’t come as a surprise but… this is a new low.
 
 ## vw & vh
 
